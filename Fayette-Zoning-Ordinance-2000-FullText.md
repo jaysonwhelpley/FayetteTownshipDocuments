@@ -737,7 +737,9 @@ All lands within the Agricultural Zone are located within an area where land may
 
 \* Refer to paragraph 1011.2, under [Section 1011 — Commercial Livestock Operations](#section-1011).
 
-[^ra37-1]: In the original document, the printed values "20,000 sq. ft." / "100 ft." in this cell are struck through and hand-corrected to "30,000 sq. ft." / "125 ft." — transcribed here as the corrected (handwritten) figures. Verify against the official recorded ordinance. [^ra37-2]: The "No Public Water or Public Sewer" lot-size figure for this row carries a handwritten mark that is not fully legible (appears to read approximately "1 ac.," possibly amended). Verify against the official recorded ordinance or the source image below before relying on this figure.
+[^ra37-1]: In the original document, the printed values "20,000 sq. ft." / "100 ft." in this cell are struck through and hand-corrected to "30,000 sq. ft." / "125 ft." — transcribed here as the corrected (handwritten) figures. Verify against the official recorded ordinance.
+
+[^ra37-2]: The "No Public Water or Public Sewer" lot-size figure for this row carries a handwritten mark that is not fully legible (appears to read approximately "1 ac.," possibly amended). Verify against the official recorded ordinance or the source image below before relying on this figure.
 
 **Source images (upright):**
 
