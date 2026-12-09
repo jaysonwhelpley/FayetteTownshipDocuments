@@ -18,6 +18,7 @@ This is a free, searchable copy of Fayette Township's ordinances and meeting min
 | See what was on a meeting agenda | [`agendas/`](agendas/) |
 | Find who to contact (supervisors, zoning officer, solicitor, and so on) | [Officer Directory](Fayette-Township-Officer-Directory.md) |
 | Get the building and land use permit application | [Land Use Permit Application (blank form, PDF)](Fayette-Land-Use-Permit-Application.pdf) |
+| Request a public record (Right-to-Know) | [Right-to-Know Request Form (blank form, PDF)](Fayette-Township-Right-to-Know-Request-Form.pdf) |
 | See the zoning map | [2017 Zoning Map (PDF)](Zoning-Map-2017-Revision.pdf) |
 | Get a list of everything and what is still missing | [Documents Index](Fayette-Township-Documents-Index.md) |
 
