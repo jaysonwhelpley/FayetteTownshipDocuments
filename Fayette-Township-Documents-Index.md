@@ -27,7 +27,7 @@ These are all scanned/image PDFs — no text layer via web scraping. Two have si
 
 | Document | Status |
 |---|---|
-| Building/Land Use Permit application (`Fayette-Land-Use-Permit-Application.pdf`) | Blank application form — user-uploaded from Fayette Township/Juniata County. Has a text layer (no OCR needed). Covers building/land use permit, driveway permit, sewage/septic, and setback fields. |
+| Building/Land Use Permit application (`Fayette-Land-Use-Permit-Application.pdf`) | Blank application form — user-uploaded from Fayette Township/Juniata County. It is a single phone-scanned image with no text layer (checked Dec 9, 2026), so it is not searchable or screen-reader readable and still needs OCR or a retyped version. Covers building/land use permit, driveway permit, sewage/septic, and setback fields. |
 | Right-to-Know request form (`Fayette-Township-Right-to-Know-Request-Form.pdf`) | Blank 2-page standard Pennsylvania Right-to-Know Law request form, with a text layer (no OCR needed). The township site links a form from its Contact Us page: https://fayettetownship.com/wp-content/uploads/2026/02/Right-to-Know-Request-2.pdf (listed contact: Sharon Lukens). Not compared line by line against the site copy. |
 
 ---
