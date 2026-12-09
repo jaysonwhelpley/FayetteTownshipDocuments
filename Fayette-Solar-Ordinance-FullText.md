@@ -1,7 +1,7 @@
 # Fayette Township Solar Energy Facility Management Ordinance, Full Text (OCR)
 
 Source: `https://fayettetownship.com/wp-content/uploads/2024/09/Fayette-Twp-Solar-Ordinance-1.pdf`
-Archived scan in this repo: not archived here (the scanned PDF is about 7.5 MB; use the township link above). 17 pages. The first page has a stamp or markings and an unreadable ordinance number, so its text is the least reliable.
+Searchable PDF in this repo: [`Fayette-Solar-Ordinance-ocr.pdf`](Fayette-Solar-Ordinance-ocr.pdf). 17 pages. The first page has a stamp or markings and an unreadable ordinance number, so its text is the least reliable.
 
 > **Unofficial text copy.** This was produced by automated text recognition (OCR, optical character recognition) from a scanned PDF on December 9, 2026, and has **not** been proofread. It can contain errors such as misread characters, section symbols, numbers or punctuation. The township's original is the official record.
 

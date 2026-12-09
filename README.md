@@ -26,7 +26,7 @@ This is a free, searchable copy of Fayette Township's ordinances and meeting min
 
 ### What is not here yet
 
-- The **Data Center Ordinance 4-2026** and the **Solar Ordinance** were converted to text on December 9, 2026 with text-recognition software. They have not been proofread at all, and the Solar Ordinance's first page is the least reliable. The Solar Ordinance's scanned original is on the township website only.
+- The **Data Center Ordinance 4-2026** and the **Solar Ordinance** were converted to text on December 9, 2026 with text-recognition software. They have not been proofread at all, and the Solar Ordinance's first page is the least reliable. Searchable PDF versions of both are in this repo too (the files ending in `-ocr.pdf`). The Solar Ordinance's untouched original is on the township website only.
 - The township's website copies of the ordinances are still scans. Nothing here changes what the township posts.
 
 ### Questions or corrections
@@ -62,7 +62,9 @@ This also happens to line up with web accessibility standards. Scanned, image-on
 | [`agendas/`](agendas/) | Board of Supervisors meeting agendas (`YYYY-MM-DD-Agenda.md`), converted from user-uploaded `.odt` files. The township site only posts the current agenda (no historical archive), so this collection starts August 2026 and grows one entry at a time as new agendas are posted. |
 | [`Fayette-Data-Center-Ordinance-4-2026-FullText.md`](Fayette-Data-Center-Ordinance-4-2026-FullText.md) | Text of the proposed Data Center Ordinance 4-2026, made with text recognition (OCR) on Dec 9, 2026. Not proofread. |
 | [`Fayette-Solar-Ordinance-FullText.md`](Fayette-Solar-Ordinance-FullText.md) | Text of the Solar Energy Facility Management Ordinance (17-page scan), made with OCR on Dec 9, 2026. Not proofread. |
-| [`Data-Center-Ordinance-4-2026.pdf`](Data-Center-Ordinance-4-2026.pdf) | Proposed Data Center Ordinance 4-2026 (22-page scan, no text layer; its text version is the file above), posted on the township site's Ordinance page in November 2026. The supervisors approved advertising it for adoption at the October 14, 2026 meeting. |
+| [`Data-Center-Ordinance-4-2026-ocr.pdf`](Data-Center-Ordinance-4-2026-ocr.pdf) | The same scanned Data Center Ordinance with a hidden text layer added, so it can be searched and copied in a PDF reader. Looks identical to the scan. Text is unproofread OCR. |
+| [`Fayette-Solar-Ordinance-ocr.pdf`](Fayette-Solar-Ordinance-ocr.pdf) | The scanned Solar Ordinance with a hidden text layer added (searchable, unproofread). |
+| [`Data-Center-Ordinance-4-2026.pdf`](Data-Center-Ordinance-4-2026.pdf) | Proposed Data Center Ordinance 4-2026 (22-page scan, no text layer; the `-ocr.pdf` file above is the searchable version), posted on the township site's Ordinance page in November 2026. The supervisors approved advertising it for adoption at the October 14, 2026 meeting. |
 | [`Zoning-Map-2017-Revision.pdf`](Zoning-Map-2017-Revision.pdf) | The 2017 revision of the township zoning map. Archived as-is (it's a map image, not a text document — no OCR attempted). |
 | [`zoning-district-tables/`](zoning-district-tables/) | The eight dimensional/use-table page images from the zoning ordinance, rotated upright and named by district and page number. Referenced inline from the full-text ordinance (see below). |
 

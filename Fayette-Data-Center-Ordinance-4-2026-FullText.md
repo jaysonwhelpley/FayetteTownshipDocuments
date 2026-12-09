@@ -1,7 +1,7 @@
 # Fayette Township Ordinance No. 4 of 2026 (Data Center Ordinance), Full Text (OCR)
 
 Source: `https://fayettetownship.com/wp-content/uploads/2026/11/Data-Center-Ordinance-4-2026-2.pdf`
-Archived scan in this repo: [`Data-Center-Ordinance-4-2026.pdf`](Data-Center-Ordinance-4-2026.pdf) (22 pages)
+Archived scan in this repo: [`Data-Center-Ordinance-4-2026.pdf`](Data-Center-Ordinance-4-2026.pdf) (22 pages). Searchable PDF: [`Data-Center-Ordinance-4-2026-ocr.pdf`](Data-Center-Ordinance-4-2026-ocr.pdf)
 
 > **Unofficial text copy.** This was produced by automated text recognition (OCR, optical character recognition) from a scanned PDF on December 9, 2026, and has **not** been proofread. It can contain errors such as misread characters, section symbols, numbers or punctuation. The township's original is the official record.
 
