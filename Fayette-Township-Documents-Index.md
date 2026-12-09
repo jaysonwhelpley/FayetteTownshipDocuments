@@ -16,7 +16,7 @@ These are all scanned/image PDFs — no text layer via web scraping. Two have si
 | Zoning Map (2017 Revision) | https://fayettetownship.com/wp-content/uploads/2024/09/Zoning-Map-2017-Revision.pdf | Archived as-is — `Zoning-Map-2017-Revision.pdf` (it's a map image, not a text document, so no OCR attempted) |
 | FATP Zoning Ordinance | https://fayettetownship.com/wp-content/uploads/2024/08/FATP-Zoning-Ordinance.pdf | **OCR'd** — see `Fayette-Zoning-Ordinance-2000-FullText.md`. The 8 dimensional/use-table pages (rotated 90° in the scan, unparseable by OCR) are manually transcribed into markdown tables in place, each with its upright source image embedded from `zoning-district-tables/` for verification |
 | Fayette Township SALDO (Subdivision & Land Development Ordinance) | https://fayettetownship.com/wp-content/uploads/2024/09/Fayette-Township-SALDO.pdf | **OCR'd** — see `Fayette-SALDO-1996-FullText.md` (clean OCR throughout, no rotated tables) |
-| Data Center Ordinance 4-2026 (proposed; advertised for adoption Oct 14, 2026) | https://fayettetownship.com/wp-content/uploads/2026/11/Data-Center-Ordinance-4-2026-1.pdf | Archived as-is — `Data-Center-Ordinance-4-2026.pdf` (22-page scanned PDF, no text layer; not yet OCR'd) |
+| Data Center Ordinance 4-2026 (proposed; advertised for adoption Oct 14, 2026) | https://fayettetownship.com/wp-content/uploads/2026/11/Data-Center-Ordinance-4-2026-2.pdf | Archived as-is — `Data-Center-Ordinance-4-2026.pdf` (22-page scanned PDF, no text layer; not yet OCR'd). The site's link changed from `...-2026-1.pdf` to `...-2026-2.pdf`; both files are byte-identical to the archived copy (checked Dec 9, 2026) |
 | Fayette Twp Solar Ordinance | https://fayettetownship.com/wp-content/uploads/2024/09/Fayette-Twp-Solar-Ordinance-1.pdf | Link only — scanned/image PDF, not yet uploaded for OCR |
 
 **Note for the land parcel project:** Zoning Ordinance (2000) and SALDO (1996) are now fully digitized and directly relevant to your 6.51-acre parcel's permitted uses, dimensional requirements, and subdivision process. The Solar Ordinance is the one remaining gap — upload it the same way (as a PDF in chat) if you want it OCR'd too.
@@ -43,6 +43,7 @@ Only the current/most recent agenda is posted on the site at any given time (no 
 | 2026 Agenda — September 9, 2026 | https://fayettetownship.com/wp-content/uploads/2026/09/2026-Agenda-September-9-2026.odt | **Archived** — [`agendas/2026-09-09-Agenda.md`](agendas/2026-09-09-Agenda.md) |
 | 2026 Agenda — October 14, 2026 | https://fayettetownship.com/wp-content/uploads/2026/11/2026-Agenda-October-14-2026.odt | **Archived** — [`agendas/2026-10-14-Agenda.md`](agendas/2026-10-14-Agenda.md) |
 | 2026 Agenda — November 11, 2026 | https://fayettetownship.com/wp-content/uploads/2026/11/2026-Agenda-November-11-2026-1.odt | **Archived** — [`agendas/2026-11-11-Agenda.md`](agendas/2026-11-11-Agenda.md) |
+| 2026 Agenda — December 9, 2026 | https://fayettetownship.com/wp-content/uploads/2026/12/2026-Agenda-December-9-2026.pdf | **Archived** — [`agendas/2026-12-09-Agenda.md`](agendas/2026-12-09-Agenda.md) (posted as a PDF with a text layer) |
 
 ---
 

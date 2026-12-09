@@ -7,3 +7,4 @@ Board of Supervisors meeting agendas, collected going forward from the township 
 - [September 9, 2026](2026-09-09-Agenda.md)
 - [October 14, 2026](2026-10-14-Agenda.md)
 - [November 11, 2026](2026-11-11-Agenda.md)
+- [December 9, 2026](2026-12-09-Agenda.md)
