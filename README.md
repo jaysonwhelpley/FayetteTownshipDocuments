@@ -14,6 +14,8 @@ This is a free, searchable copy of Fayette Township's ordinances and meeting min
 |---|---|
 | See what is allowed on a piece of land (uses, setbacks, lot sizes) | [Zoning Ordinance](Fayette-Zoning-Ordinance-2000-FullText.md). Start at the table of contents at the top. |
 | See the rules for dividing land or building a new development | [Subdivision and Land Development Ordinance](Fayette-SALDO-1996-FullText.md). It also has a table of contents at the top. |
+| Read the proposed rules for data centers | [Data Center Ordinance 4-2026](Fayette-Data-Center-Ordinance-4-2026-FullText.md) (unproofread text copy) |
+| Read the rules for solar energy systems | [Solar Ordinance](Fayette-Solar-Ordinance-FullText.md) (unproofread text copy) |
 | Read what the Board of Supervisors decided at a meeting | [`meeting-minutes/`](meeting-minutes/) has one file per meeting. All of them in one file: [minutes archive](Fayette-Township-Meeting-Minutes-Archive.md). |
 | See what was on a meeting agenda | [`agendas/`](agendas/) |
 | Find who to contact (supervisors, zoning officer, solicitor, and so on) | [Officer Directory](Fayette-Township-Officer-Directory.md) |
@@ -24,8 +26,8 @@ This is a free, searchable copy of Fayette Township's ordinances and meeting min
 
 ### What is not here yet
 
-- The proposed **Data Center Ordinance 4-2026** is included only as the township's original scanned PDF. It has not been converted to text.
-- The **Solar Ordinance** is not included. It is on the township's website as a scan.
+- The **Data Center Ordinance 4-2026** and the **Solar Ordinance** were converted to text on December 9, 2026 with text-recognition software. They have not been proofread at all, and the Solar Ordinance's first page is the least reliable. The Solar Ordinance's scanned original is on the township website only.
+- The township's website copies of the ordinances are still scans. Nothing here changes what the township posts.
 
 ### Questions or corrections
 
@@ -58,7 +60,9 @@ This also happens to line up with web accessibility standards. Scanned, image-on
 | [`Fayette-Township-Meeting-Minutes-Archive.md`](Fayette-Township-Meeting-Minutes-Archive.md) | Full text of all 29 available Board of Supervisors meeting minutes, June 2024 – October 2026, in one file. A few were converted from user-uploaded `.odt` files via pandoc where the web version wasn't scrapable. |
 | [`meeting-minutes/`](meeting-minutes/) | The same 29 meetings, split into one file per meeting (`YYYY-MM-DD-Minutes.md`), for linking to or reading a single meeting without opening the full archive. |
 | [`agendas/`](agendas/) | Board of Supervisors meeting agendas (`YYYY-MM-DD-Agenda.md`), converted from user-uploaded `.odt` files. The township site only posts the current agenda (no historical archive), so this collection starts August 2026 and grows one entry at a time as new agendas are posted. |
-| [`Data-Center-Ordinance-4-2026.pdf`](Data-Center-Ordinance-4-2026.pdf) | Proposed Data Center Ordinance 4-2026 (22-page scan, no text layer — not yet OCR'd), posted on the township site's Ordinance page in November 2026. The supervisors approved advertising it for adoption at the October 14, 2026 meeting. |
+| [`Fayette-Data-Center-Ordinance-4-2026-FullText.md`](Fayette-Data-Center-Ordinance-4-2026-FullText.md) | Text of the proposed Data Center Ordinance 4-2026, made with text recognition (OCR) on Dec 9, 2026. Not proofread. |
+| [`Fayette-Solar-Ordinance-FullText.md`](Fayette-Solar-Ordinance-FullText.md) | Text of the Solar Energy Facility Management Ordinance (17-page scan), made with OCR on Dec 9, 2026. Not proofread. |
+| [`Data-Center-Ordinance-4-2026.pdf`](Data-Center-Ordinance-4-2026.pdf) | Proposed Data Center Ordinance 4-2026 (22-page scan, no text layer; its text version is the file above), posted on the township site's Ordinance page in November 2026. The supervisors approved advertising it for adoption at the October 14, 2026 meeting. |
 | [`Zoning-Map-2017-Revision.pdf`](Zoning-Map-2017-Revision.pdf) | The 2017 revision of the township zoning map. Archived as-is (it's a map image, not a text document — no OCR attempted). |
 | [`zoning-district-tables/`](zoning-district-tables/) | The eight dimensional/use-table page images from the zoning ordinance, rotated upright and named by district and page number. Referenced inline from the full-text ordinance (see below). |
 
@@ -75,7 +79,7 @@ A couple of cells in the RA District table (under [Article IV](Fayette-Zoning-Or
 ## Notes on the underlying ordinances
 
 - **Zoning Ordinance (2000)** and **SALDO (1996)** are the two ordinances most directly relevant to permitted uses, dimensional requirements, and the subdivision process.
-- The **Solar Ordinance** has not yet been OCR'd (link-only in the index) — solar on agricultural land is currently not permitted without a zoning amendment or variance, per multiple mentions in the meeting minutes.
+- The **Solar Ordinance** was OCR'd on Dec 9, 2026 (unproofread; see `Fayette-Solar-Ordinance-FullText.md`) — solar on agricultural land is currently not permitted without a zoning amendment or variance, per multiple mentions in the meeting minutes.
 - A **Floodplain Management Ordinance** was in active drafting as of the last minutes captured here (Oct 2025–Jan 2026) — the township did not have one as of that point.
 - The supervisors were actively developing a **data center ordinance** as of the most recent minutes (raised Apr 2026, ongoing through Jun 2026).
 
