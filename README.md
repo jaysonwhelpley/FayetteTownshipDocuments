@@ -1,5 +1,37 @@
 # Fayette Township Documents (Juniata County, PA)
 
+## Start here
+
+This is a free, searchable copy of Fayette Township's ordinances and meeting minutes. The township's website posts many of these as scanned pictures of pages, which can't be searched or read aloud by a screen reader (software that reads a page aloud for people who are blind or have low vision). Here they are plain text.
+
+**You don't need any special software.** Click a file name below and your web browser will display it. To find a word, press Ctrl+F (Cmd+F on a Mac). Every file works with a screen reader.
+
+**This is an unofficial copy.** It was made with text-recognition software and AI assistance and has not been proofread line by line. The township's original documents are the official record. Before you rely on a number, a setback, or a section reference, check it against the original.
+
+### What are you looking for?
+
+| I want to... | Open this |
+|---|---|
+| See what is allowed on a piece of land (uses, setbacks, lot sizes) | [Zoning Ordinance](Fayette-Zoning-Ordinance-2000-FullText.md). Start at the table of contents at the top. |
+| See the rules for dividing land or building a new development | [Subdivision and Land Development Ordinance](Fayette-SALDO-1996-FullText.md). It also has a table of contents at the top. |
+| Read what the Board of Supervisors decided at a meeting | [`meeting-minutes/`](meeting-minutes/) has one file per meeting. All of them in one file: [minutes archive](Fayette-Township-Meeting-Minutes-Archive.md). |
+| See what was on a meeting agenda | [`agendas/`](agendas/) |
+| Find who to contact (supervisors, zoning officer, solicitor, and so on) | [Officer Directory](Fayette-Township-Officer-Directory.md) |
+| Get the building and land use permit application | [Land Use Permit Application (blank form, PDF)](Fayette-Land-Use-Permit-Application.pdf) |
+| See the zoning map | [2017 Zoning Map (PDF)](Zoning-Map-2017-Revision.pdf) |
+| Get a list of everything and what is still missing | [Documents Index](Fayette-Township-Documents-Index.md) |
+
+### What is not here yet
+
+- The proposed **Data Center Ordinance 4-2026** is included only as the township's original scanned PDF. It has not been converted to text.
+- The **Solar Ordinance** is not included. It is on the township's website as a scan.
+
+### Questions or corrections
+
+If you find a mistake, please tell the repository owner, Jayson Whelpley, through his GitHub profile ([@jaysonwhelpley](https://github.com/jaysonwhelpley)). Corrections are welcome, and the township is welcome to use any of this.
+
+---
+
 A personal archive of Fayette Township's publicly posted ordinances, zoning map, and meeting minutes, converted to searchable/readable text where the source was a scanned or otherwise non-machine-readable file.
 
 Source: [fayettetownship.com](https://fayettetownship.com/) — scraped/collected July 27, 2026.
